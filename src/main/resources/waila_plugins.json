@@ -1,0 +1,11 @@
+{
+  "potioncraft:wthit": {
+    "entrypoints": {
+      "common": "net.funkpla.wthit_potioncraft.PotioncraftWthit",
+      "client": "net.funkpla.wthit_potioncraft.PotioncraftWthitClient"
+    },
+    "side": "*",
+    "required": [
+    ]
+  }
+}

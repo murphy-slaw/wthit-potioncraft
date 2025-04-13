@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "wthit_potioncraft",
+	"version": "${version}",
+	"name": "Potioncraft: WTHIT",
+	"description": "Simple WTHIT Plugin to display Potioncraft potion cauldron properties.",
+	"authors": [
+		"murphy_slaw"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/wthit-potioncraft-plugin",
+		"sources": "https://github.com/murphy-slaw/wthit-potioncraft"
+	},
+	"license": "MIT",
+	"icon": "assets/wthit_potioncraft/icon.png",
+	"environment": "*",
+	"entrypoints": {},
+	"mixins": [
+		"wthit_potioncraft.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.15.11",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"potioncraft": "*",
+		"forgeconfigapiport": "*"
+	}
+}
